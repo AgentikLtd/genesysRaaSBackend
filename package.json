@@ -1,0 +1,24 @@
+{
+  "name": "genesys-rules-engine",
+  "version": "3.0.0",
+  "description": "Flexible rules engine with data table integration for Genesys Cloud - Data Table source",
+  "main": "index.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node index.js",
+    "validate": "node -c index.js"
+  },
+  "keywords": [
+    "genesys",
+    "cloud",
+    "rules-engine",
+    "routing",
+    "data-action",
+    "lambda",
+    "data-table"
+  ],
+  "author": "Agentik Ltd.",
+  "license": "MIT"
+}
